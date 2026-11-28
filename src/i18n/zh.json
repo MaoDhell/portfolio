@@ -11,6 +11,26 @@
   },
   "hero":{
     "name": "Laura-猫D",
-    "rol": "开发者 / 设计师"
+    "rol1": "开发者",
+    "rol2": "设计师"
+  },
+  "about": {
+    "bio": {
+      "title": "关于我",
+      "body": "软件开发者，麦德林软件工程专业学生。我使用 React、Node 和 Java 从头到尾构建 Web 产品，并将实时 3D 带入浏览器。",
+      "highlight": "特色项目：Zentrix，为 Pablo Tobón Uribe 医院提供自动化的计费警报和报告。"
+    },
+    "stack": { "title": "技术栈", "backend": "后端", "frontend": "前端", "data": "数据", "visual": "视觉" },
+    "edu": {
+      "title": "教育背景",
+      "i1": { "title": "软件工程", "sub": "在读" },
+      "i2": { "title": "视觉图形媒体开发技术员", "sub": "SENA" },
+      "i3": { "title": "人工智能训练营", "sub": "159 小时" }
+    },
+    "status": {
+      "title": "状态",
+      "body": "可接受自由职业项目 · 麦德林，哥伦比亚",
+      "cta": "查看项目 →"
+    }
   }
 }

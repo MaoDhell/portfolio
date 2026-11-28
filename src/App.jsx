@@ -1,15 +1,19 @@
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Hero from './sections/Hero'
+import About from './sections/About'
+import Scene from './scene/Scene'
 
-const App = () => {
-  return (
-    <main className="min-h-screen flex flex-col">
+const App = () => (
+  <>
+    <Scene/>
+    <main className="relative z-10 flex flex-col">
       <Navbar />
       <Hero />
-      <Footer />
+      <About />
+      <Footer className="relative bg-[var(--color-black)]" />
     </main>
-  )
-}
+  </>
+)
 
 export default App

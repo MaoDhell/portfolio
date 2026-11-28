@@ -11,6 +11,27 @@
   },
   "hero":{
     "name": "Laura-猫D",
-    "rol": "Desarrolladora & Diseñadora"
+    "rol1": "Desarrolladora",
+    "rol2": "Diseñadora"
+  },
+  "about": {
+    "bio": {
+      "title": "Sobre mí",
+      "body": "Desarrolladora de software, estudiante de Ingeniería de Software en Medellín. Construyo productos web de principio a fin con React, Node y Java, y llevo el 3D en tiempo real al navegador.",
+      "highlight": "Proyecto destacado: Zentrix, alertas y reportes de facturación automatizados para el Hospital Pablo Tobón Uribe."
+    },
+    "stack": { "title": "Stack", "backend": "Back", "frontend": "Front", "data": "Datos", "visual": "Visual" },
+    "edu": {
+      "title": "Formación",
+      "i1": { "title": "Ingeniería de Software", "sub": "En curso" },
+      "i2": { "title": "Tecnóloga en Desarrollo de Medios Gráficos Visuales", "sub": "SENA" },
+      "i3": { "title": "Bootcamp de IA", "sub": "159 horas" }
+    },
+    "status": {
+      "title": "Status",
+      "body": "Disponible para proyectos freelance · Medellín, CO",
+      "cta": "Ver proyectos →"
+    }
   }
+
 }
