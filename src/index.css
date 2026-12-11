@@ -2,7 +2,7 @@
 
 @theme {
   --color-red: #D5182E;
-  --color-black: #1E1E1D;
+  --color-black: #131313;
   --color-light-pink: #E76B97;
   --color-hot-pink: #E7427E;
   --color-cyan: #08C4D6;
@@ -22,7 +22,7 @@
   }
 
   body {
-    background-color: #1E1E1D;
+    background-color: #131313;
     color: white;
     font-family: 'Inter', sans-serif;
     overflow-x: hidden;
@@ -65,4 +65,9 @@
   14%  { opacity: 0.25; }
   20%  { opacity: 1; }
   100% { clip-path: inset(-10% -10% -10% -10%); opacity: 1; }
+}
+
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
 }
