@@ -17,8 +17,12 @@
   "about": {
     "bio": {
       "title": "关于我",
-      "body": "软件开发者，麦德林软件工程专业学生。我使用 React、Node 和 Java 从头到尾构建 Web 产品，并将实时 3D 带入浏览器。",
-      "highlight": "特色项目：Zentrix，为 Pablo Tobón Uribe 医院提供自动化的计费警报和报告。"
+      "body": "我是一名软件开发者；我喜欢从连接一切的逻辑到与人连接的界面进行构建。我喜欢当一切都契合在一起，就像一个设计精良、机制隐形的游戏。",
+      "lines": [
+        { "k": "个人简介", "v": "好奇、富有表现力，并且有点固执（在合理范围内）" },
+        { "k": "动力来源", "v": "冷咖啡、像素艺术和每次提交都会改变的播放列表" },
+        { "k": "状态", "v": "可能正在进行一款游戏、一门课程或一个想法" }
+      ]
     },
     "stack": { "title": "技术栈", "backend": "后端", "frontend": "前端", "data": "数据", "visual": "视觉" },
     "edu": {
@@ -29,8 +33,55 @@
     },
     "status": {
       "title": "状态",
-      "body": "可接受自由职业项目 · 麦德林，哥伦比亚",
-      "cta": "查看项目 →"
+      "body": "可用 · 自由职业",
+      "cta": "让我们聊聊 →"
     }
-  }
+  },
+  "projects": {
+    "title": "精选项目",
+    "subtitle": "作品集",
+    "more": "查看完整作品集",
+    "types": { "class": "课堂项目", "personal": "个人项目", "freelance": "自由职业", "company": "公司项目", "collab": "合作项目", "opensource": "开源项目", "contest": "竞赛项目" },
+    "types_soft": {"web": "Web 应用", "mobile": "移动应用", "desktop": "桌面应用", "game": "视频游戏", "frontend": "前端", "backend": "后端", "fullstack": "全栈", 
+                    "api": "API"},
+    "types_visual":{"illustration":"插图","concept":"概念设计","3dmodeling":"3D建模","assets":"资源","props":"道具","environments":"环境","uiux":"UI/UX","branding":"品牌设计","motiongraphics":"动态图形",
+                    "postproduction":"后期制作","logos":"标志设计","hud":"HUD界面","characters":"角色设计"},
+    "tech_soft":{"react":"React","tailwind":"Tailwind","nodejs":"Node.js","java":"Java","mysql":"MySQL","springboot":"Spring Boot","python":"Python","blender":"Blender","r3f":"R3F","html":"HTML",
+                  "css":"CSS","firebase":"Firebase","threejs":"Three.js","unity":"Unity","unreal":"Unreal","sqlserver":"SQLServer","mongodb":"MongoDB","javascript":"JavaScript", "streamlit": "Streamlit",
+                  "gemini": "Google Gemini API", "reportlab": "ReportLab", "reactnative": "React Native", "reactnavigation": "React Navigation"},
+   	"tech_visual":{"blender":"Blender","illustrator":"Illustrator","figma":"Figma","photoshop":"Photoshop","aftereffects":"After Effects","premiere":"Premiere","substancepainter":"Substance Painter","zbrush":"ZBrush"},
+   	"origin": 	"来源",
+   	"items":{
+     	"vetclinic":{"desc":"用于管理患者（宠物）信息、病历、预约等的应用程序。"},
+     	"zentrix":{"desc":"集中跟踪发票，生成关键警报，记录可追溯性，并生成自动报告。"},
+     	"portfolio":{"desc":"个人网站，展示我作为软件和视觉开发者的自我介绍，并展示我的精选项目。"},
+      "salary":{"desc":"使用 Python 开发的应用程序，用于计算和可视化薪资增长预测，通过 REST API 集成外部服务。"},
+      "gameVault":{"desc":"使用 React Native 开发的移动应用程序，用于视频游戏目录。允许用户浏览游戏标题，查看详细信息，并通过交互式表单注册新游戏。"}
+    }
+  },
+  "portfolio": {
+    "back": "返回",
+    "title": {"software":"软件项目","visual":"视觉项目"},
+    "tech": "技术栈",
+    "type": "项目类型",
+    "all": "所有",
+    "count_one": "{{count}} 个项目",
+    "count_other": "{{count}} 个项目",
+    "empty": "没有找到符合条件的项目",
+    "origin": "来源"
+  },
+  "contact": {
+    "title": "让我们聊聊！",
+    "formTitle": "联系表单",
+    "blurb": "如果你有任何问题、想法或合作机会，请随时联系我。我会尽快回复你。",
+    "name": "姓名",
+    "email": "电子邮件",
+    "message": "留言...",
+    "send": "发送",
+    "sending": "发送中...",
+    "sent": "消息已发送！我会尽快回复你。",
+    "error": "发送失败，请重试或通过 LinkedIn 联系我。",
+    "consent": "我同意根据",
+    "consentLink": "隐私政策"
+  }   
 }

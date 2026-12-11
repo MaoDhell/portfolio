@@ -17,8 +17,12 @@
   "about": {
     "bio": {
       "title": "About me",
-      "body": "Software developer, Software Engineering student in Medellín. I build web products from start to finish with React, Node and Java, and bring real-time 3D to the browser.",
-      "highlight": "Featured project: Zentrix, automated billing alerts and reports for Hospital Pablo Tobón Uribe."
+      "body": "I'm a software developer; I enjoy building from the logic that connects everything to the interfaces that connect with people. I like when everything fits together, like a well-designed game with invisible mechanics.",
+      "lines": [
+        { "k": "PROFILE", "v": "Curious, expressive, and a bit stubborn (within reason)" },
+        { "k": "FUEL", "v": "Cold coffee, pixel art, and playlists that change with each commit" },
+        { "k": "STATUS", "v": "Probably halfway through a game, a course, or a thought" }
+      ]
     },
     "stack": { "title": "Stack", "backend": "Back", "frontend": "Front", "data": "Data", "visual": "Visual" },
     "edu": {
@@ -29,8 +33,55 @@
     },
     "status": {
       "title": "Status",
-      "body": "Available for freelance projects · Medellín, CO",
-      "cta": "See projects →"
+      "body": "Available · Freelance",
+      "cta": "Let's talk →"
     }
+  },
+  "projects": {
+    "title": "Selected Projects",
+    "subtitle": "Portfolio",
+    "more": "See full portfolio",
+    "types": { "class": "Class Projects", "personal": "Personal", "freelance": "Freelance", "company": "Company", "collab": "Collaboration", "opensource": "Open Source", "contest": "Contest" },
+    "types_soft": {"web": "Web Application", "mobile": "Mobile Application", "desktop": "Desktop Application", "game": "Video Game", "frontend": "Frontend", "backend": "Backend", "fullstack": "Fullstack", 
+                    "api": "API"},
+    "types_visual": {"illustration": "Illustration", "concept": "Concept", "3dmodeling": "3D Modeling", "assets": "Assets", "props": "Props", "environments": "Environments", "uiux": "UI/UX", 
+                    "branding": "Branding", 	"motiongraphics":"Motion Graphics","postproduction":"Postproduction","logos":"Logos","hud":"Hud","characters":"Characters"},
+    "tech_soft": {"react":"React","tailwind":"Tailwind","nodejs":"Node.js","java":"Java","mysql":"MySQL","springboot":"Spring Boot","python":"Python","blender":"Blender","r3f":"R3F","html":"HTML",
+                  "css":"CSS","firebase":"Firebase","threejs":"Three.js","unity":"Unity","unreal":"Unreal","sqlserver":"SQLServer","mongodb":"MongoDB","javascript":"JavaScript","streamlit": "Streamlit",
+                  "gemini": "Google Gemini API", "reportlab": "ReportLab", "reactnative": "React Native", "reactnavigation": "React Navigation"},
+    "tech_visual":{"blender":"Blender","illustrator":"Illustrator","figma":"Figma","photoshop":"Photoshop","aftereffects":"After Effects","premiere":"Premiere","substancepainter":"Substance Painter","zbrush":"ZBrush"},
+    "origin": 	"Origin",
+   	"items":{
+     	"vetclinic":{"desc":"Application to manage patient (pet) information, medical history, appointments, and more..."},
+     	"zentrix":{"desc":"Centralizes invoice tracking, generates key alerts, records traceability, and produces automatic reports."},
+     	"portfolio":{"desc":"Personal website where I present myself as a software and visual developer and showcase my featured projects."},
+      "salary":{"desc":"Application developed in Python to calculate and visualize salary growth projections, integrating external services via REST API."},
+      "gameVault":{"desc":"Mobile application for cataloging video games developed with React Native. It allows users to explore titles, view detailed information, and register new video games through interactive forms."}
+    }
+  },
+  "portfolio": {
+    "back": "Back",
+    "title": {"software":"Software Projects","visual":"Visual Projects"}, 
+    "tech": "Technologies",
+    "type": "Project type",
+    "all": "All",
+    "count_one": "{{count}} project",
+    "count_other": "{{count}} projects",
+    "empty": "No projects found for the selected filters.",
+    "origin": "Origin"
+    },
+  "contact": {
+    "title": "Let's talk!",
+    "formTitle": "Send me a message",
+    "blurb": "I am always open to new opportunities and collaborations. If you have a project in mind or just want to say hi, feel free to reach out. I look forward to connecting with you!",
+    "name": "Your Name",
+    "email": "Your Email",
+    "message": "Your Message...",
+    "send": "Send",
+    "sending": "Sending...",
+    "sent": "Message sent! I will get back to you soon.",
+    "error": "Something went wrong. Please try again or reach out to me on LinkedIn.",
+    "consent": "I consent to the processing of my data according to the",
+    "consentLink": "privacy policy"
   }
 }

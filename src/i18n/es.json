@@ -17,8 +17,12 @@
   "about": {
     "bio": {
       "title": "Sobre mí",
-      "body": "Desarrolladora de software, estudiante de Ingeniería de Software en Medellín. Construyo productos web de principio a fin con React, Node y Java, y llevo el 3D en tiempo real al navegador.",
-      "highlight": "Proyecto destacado: Zentrix, alertas y reportes de facturación automatizados para el Hospital Pablo Tobón Uribe."
+      "body": "Soy desarrolladora de software; disfruto construir desde la lógica que une todo hasta las interfaces que conectan con las personas. Me gusta cuando todo encaja, como un juego bien diseñado con mecánicas invisibles.",
+      "lines": [
+        { "k": "PERFIL", "v": "Leo, curiosa, expresiva y un poco terca (en la medida justa)" },
+        { "k": "COMBUSTIBLE", "v": "Café frío, pixel art y playlists que cambian con cada commit" },
+        { "k": "ESTADO", "v": "Probablemente a mitad de un juego, un curso o un pensamiento" }
+      ]
     },
     "stack": { "title": "Stack", "backend": "Back", "frontend": "Front", "data": "Datos", "visual": "Visual" },
     "edu": {
@@ -29,9 +33,56 @@
     },
     "status": {
       "title": "Status",
-      "body": "Disponible para proyectos freelance · Medellín, CO",
-      "cta": "Ver proyectos →"
+      "body": "Disponible · Freelance",
+      "cta": "Hablemos →"
     }
+  },
+  "projects": {
+    "title": "Proyectos seleccionados",
+    "subtitle": "Portafolio",
+    "more": "Ver portafolio completo",
+    "types": { "class": "Proyecto de clase", "personal": "Personal", "freelance": "Freelance", "company": "Empresa", "collab": "Colaboración", "opensource": "Open Source", "contest": "Concurso" },
+    "types_soft": {"web": "Aplicación Web", "mobile": "Aplicación Móvil", "desktop": "Aplicación de Escritorio", "game": "Videojuego", "frontend": "Frontend", "backend": "Backend", "fullstack": "Fullstack", 
+                    "api": "API"},
+    "types_visual": {"illustration": "Ilustración", "concept": "Concept", "3dmodeling": "Modelado 3D", "assets": "Assets", "props": "Props", "environments": "Escenarios", "uiux": "UI/UX", "branding": "Branding", 
+                      "motiongraphics": "Motion Graphics", "postproduction": "Postproducción", "logos": "Logos", "hud": "Hud", "characters": "Personajes"},
+    "tech_soft": {"react": "React", "tailwind": "Tailwind", "nodejs": "Node.js", "java": "Java", "mysql": "MySQL", "springboot": "Spring Boot", "python": "Python", "blender": "Blender", "r3f": "R3F", 
+                  "html": "HTML", "css": "CSS", "firebase": "Firebase", "threejs": "Three.js", "unity": "Unity", "unreal": "Unreal", "sqlserver": "SQLServer", "mongodb": "MongoDB", "javascript": "JavaScript",   
+                  "streamlit": "Streamlit", "gemini": "Google Gemini API", "reportlab": "ReportLab", "reactnative": "React Native", "reactnavigation": "React Navigation"},
+    "tech_visual": {"blender": "Blender", "illustrator": "Illustrator", "figma": "Figma", "photoshop": "Photoshop", "aftereffects": "After Effects", "premiere": "Premiere", "substancepainter": "Substance Painter",
+                    "zbrush": "ZBrush"},
+    "origin": "Origen",
+    "items": {
+      "vetclinic": { "desc": "Aplicación para administrar información de pacientes (mascotas), historial médico, citas y más..." },
+      "zentrix":   { "desc": "Centraliza el seguimiento de facturas, genera alertas clave, registra trazabilidad y produce informes automáticos." },
+      "portfolio": { "desc": "Sitio web personal donde me presento como desarrolladora de software y visual, y muestro mis proyectos destacados." },
+      "salary":    { "desc": "Aplicación desarrollada en Python para calcular y visualizar proyecciones de crecimiento salarial, integrando servicios externos mediante API REST.."},
+      "gameVault": { "desc": "Aplicación móvil de catálogo de videojuegos que integra navegación entre pantallas, formularios controlados y una sección de noticias con actualización automática." }
+      }
+  },
+  "portfolio": {
+    "back": "Volver",
+    "title": { "software": "Desarrollo software", "visual": "Desarrollo visual" },
+    "tech": "Tecnología",
+    "type": "Tipo de proyecto",
+    "all": "Todos",
+    "count_one": "{{count}} proyecto",
+    "count_other": "{{count}} proyectos",
+    "empty": "Aún no hay proyectos con estos filtros.",
+    "origin": "Origen"
+  },
+  "contact": {
+    "title": "¡Hablemos!",
+    "formTitle": "Escríbeme",
+    "blurb": "¿Colaborar? ¿Crear algo brutal? ¿Solo decir hola? Estoy abierta a nuevos proyectos, equipos y retos.",
+    "name": "Tu nombre",
+    "email": "Tu correo electrónico",
+    "message": "Tu mensaje...",
+    "send": "Enviar",
+    "sending": "Enviando...",
+    "sent": "¡Mensaje enviado! Te respondo pronto.",
+    "error": "Algo falló. Intenta de nuevo o escríbeme por LinkedIn.",
+    "consent": "Acepto el tratamiento de mis datos según la",
+    "consentLink": "política de privacidad"
   }
-
 }
