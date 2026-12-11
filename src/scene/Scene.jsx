@@ -219,30 +219,43 @@ const Loader = () => {
   )
 }
 
-const Scene = () => (
-  <>
-    <Loader />
-    <Canvas
-      shadows
-      dpr={[1, 1.5]}
-      camera={{ position: [5, 9, 12], fov: 45 }}
-      eventSource={document.getElementById('root')}
-      eventPrefix="client"
-      style={{ position: 'fixed', inset: 0, zIndex: 0 }}
-    >
-      <ambientLight intensity={0.2} />
-      <pointLight position={[5, 5, -4]} intensity={5} color="#ff69b4" distance={5} decay={1} />
-      <pointLight position={[-6, 5, -2]} intensity={8} distance={10} decay={1} color="#08C4D6" />
-      <pointLight position={[5, 8, 3]} intensity={5} color="#D5182E" distance={10} decay={1} />
-      <Room />
-      <Character />
-      <CameraRig />
-      <EffectComposer multisampling={0}>
-        <N8AO aoRadius={0.5} intensity={1.5} quality="medium" halfRes />
-        <Bloom luminanceThreshold={0.6} intensity={0.8} mipmapBlur />
-      </EffectComposer>
-    </Canvas>
-  </>
-)
+const Scene = () => {
+  const [active, setActive] = useState(true)
+
+  useEffect(() => {
+    const check = () => {
+    const projects = document.getElementById('projects')
+    const limit = projects ? projects.offsetTop : window.innerHeight * 2
+    setActive(window.scrollY < limit)
+   } 
+  }, [])
+
+  return (
+    <>
+      <Loader />
+      <Canvas
+        frameloop={active ? 'always' : 'never'}
+        shadows
+        dpr={[1, 1.5]}
+        camera={{ position: [5, 9, 12], fov: 45 }}
+        eventSource={document.getElementById('root')}
+        eventPrefix="client"
+        style={{ position: 'fixed', inset: 0, zIndex: 0 }}
+      >
+        <ambientLight intensity={0.2} />
+        <pointLight position={[5, 5, -4]} intensity={5} color="#ff69b4" distance={5} decay={1} />
+        <pointLight position={[-6, 5, -2]} intensity={8} distance={10} decay={1} color="#08C4D6" />
+        <pointLight position={[5, 8, 3]} intensity={5} color="#D5182E" distance={10} decay={1} />
+        <Room />
+        <Character />
+        <CameraRig />
+        <EffectComposer multisampling={0}>
+          <N8AO aoRadius={0.5} intensity={1.5} quality="medium" halfRes />
+          <Bloom luminanceThreshold={0.6} intensity={0.8} mipmapBlur />
+        </EffectComposer>
+      </Canvas>
+    </>
+  )
+}
 
 export default Scene

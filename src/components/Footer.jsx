@@ -1,10 +1,12 @@
-import Logo from '../assets/logo.svg';
+import Logo from '../assets/Logo.svg';
 import { useTranslation } from 'react-i18next';
 import { IoLogoGithub, IoLogoLinkedin } from 'react-icons/io5';
 import LanguageSelector from './LanguageSelector';
+import { useNavigate } from 'react-router-dom';
 
 const Footer = () => {
     const { t } = useTranslation();
+    const navigate = useNavigate();
 
     return (
         <footer className="relative mt-auto text-white overflow-hidden w-full">
@@ -16,7 +18,7 @@ const Footer = () => {
                     
                     {/* Logo + texto decorativo */}
                     <div className="flex items-center gap-3">
-                        <img src={Logo} alt="猫D." className="h-8" />
+                        <img src={Logo} alt="猫D." className="h-8" onClick={() =>  navigate('/#hero')}/>
                         <span className="text-[var(--color-cyan)] font-mono text-xs tracking-widest opacity-60">
                             v2.0.26
                         </span>
