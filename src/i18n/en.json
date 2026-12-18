@@ -41,22 +41,46 @@
     "title": "Selected Projects",
     "subtitle": "Portfolio",
     "more": "See full portfolio",
-    "types": { "class": "Class Projects", "personal": "Personal", "freelance": "Freelance", "company": "Company", "collab": "Collaboration", "opensource": "Open Source", "contest": "Contest" },
+    "areas": { "visualDev": "Visual Art", "visualDesign": "Visual Design", "game": "Video Games" },
+    "status": { "wip": "Work in progress" },
+    "types": { "class": "Class Projects", "personal": "Personal", "freelance": "Freelance", "company": "Company", "collab": "Collaboration", "opensource": "Open Source", "contest": "Contest", "exercise": "Portfolio Exercise" },
     "types_soft": {"web": "Web Application", "mobile": "Mobile Application", "desktop": "Desktop Application", "game": "Video Game", "frontend": "Frontend", "backend": "Backend", "fullstack": "Fullstack", 
                     "api": "API"},
-    "types_visual": {"illustration": "Illustration", "concept": "Concept", "3dmodeling": "3D Modeling", "assets": "Assets", "props": "Props", "environments": "Environments", "uiux": "UI/UX", 
-                    "branding": "Branding", 	"motiongraphics":"Motion Graphics","postproduction":"Postproduction","logos":"Logos","hud":"Hud","characters":"Characters"},
+    "types_visual": {
+        "illustration": "Illustration", "concept": "Concept art", "characters": "Character design",
+        "environments": "Environment design", "assets2d": "2D Assets", "assets3d": "3D Assets",
+        "3dmodeling": "3D modeling and rendering", "exploratory": "Exploratory visuals", "motiongraphics": "Motion graphics",
+        "branding": "Branding and visual identity", "graphics": "Graphic design and communication",
+        "packaging": "Packaging", "uiux": "Interface design", "hud": "HUD",
+        "gamedesign": "Game design", "narrative": "Narrative design", "leveldesign": "Level design",
+        "prototyping": "Prototyping", "techart": "Technical art", "video": "Video"
+      },
     "tech_soft": {"react":"React","tailwind":"Tailwind","nodejs":"Node.js","java":"Java","mysql":"MySQL","springboot":"Spring Boot","python":"Python","blender":"Blender","r3f":"R3F","html":"HTML",
                   "css":"CSS","firebase":"Firebase","threejs":"Three.js","unity":"Unity","unreal":"Unreal","sqlserver":"SQLServer","mongodb":"MongoDB","javascript":"JavaScript","streamlit": "Streamlit",
                   "gemini": "Google Gemini API", "reportlab": "ReportLab", "reactnative": "React Native", "reactnavigation": "React Navigation"},
-    "tech_visual":{"blender":"Blender","illustrator":"Illustrator","figma":"Figma","photoshop":"Photoshop","aftereffects":"After Effects","premiere":"Premiere","substancepainter":"Substance Painter","zbrush":"ZBrush"},
+    "tech_visual":{"blender":"Blender","illustrator":"Illustrator","figma":"Figma","photoshop":"Photoshop","aftereffects":"After Effects","premiere":"Premiere","substancepainter":"Substance Painter","zbrush":"ZBrush", "capcut":"CapCut"},
     "origin": 	"Origin",
    	"items":{
      	"vetclinic":{"desc":"Application to manage patient (pet) information, medical history, appointments, and more..."},
      	"zentrix":{"desc":"Centralizes invoice tracking, generates key alerts, records traceability, and produces automatic reports."},
      	"portfolio":{"desc":"Personal website where I present myself as a software and visual developer and showcase my featured projects."},
       "salary":{"desc":"Application developed in Python to calculate and visualize salary growth projections, integrating external services via REST API."},
-      "gameVault":{"desc":"Mobile application for cataloging video games developed with React Native. It allows users to explore titles, view detailed information, and register new video games through interactive forms."}
+      "gameVault":{"desc":"Mobile application for cataloging video games developed with React Native. It allows users to explore titles, view detailed information, and register new video games through interactive forms."},
+      "scarletto":{"desc":"Complete branding for a pastry shop: name, logo, mascot, identity manual, and applications.",
+                    "long":"I started from a brief with the founder to build the brand from scratch. The name comes from Scarlet, her name, and Scarletto fit what she envisioned. I designed the strawberry logo with a bitten cookie, a mico as a mascot based on her real pet, and the entire visual system: typography, palette, correct and incorrect uses, and applications in stationery, merchandising, and packaging.",
+                    "role":"Naming, logo design, mascot design, identity manual, and applications."
+                  },
+      "betinto":     { "desc": "Identity manual, graphic pieces, and video for a coffee brand.",
+                      "role": "The identity manual was created based on the existing logo, followed by graphic pieces and video. The logo was already owned by the brand." 
+                },
+      "vikingsBarber": { "desc": "Visual identity for a Viking-themed barbershop.", "role": "Identity created for my brother's barbershop." },
+      "ejerciciosIdentidad": { "desc": "Two complete identity exercises: logo, pattern, palette, variants, and applications." },
+      "squarePrime": { "desc": "Minimalist packaging in green tones for a perfume aimed at college students, with 3D rendering.", "role":"Packaging modeled and designed in 3D as practice" },
+      "orangeEve":   { "desc": "Gluten-free soda packaging aimed at parents: mysterious red color and graphics suggesting a secret recipe, with 3D renders.", "role":"Packaging modeled and designed in 3D as practice" },
+      "fundacion":   { "desc": "Digital communication pieces for the Fraternidad Medellín Foundation, in partnership with Comfama: invitations, seasonal messages, mailings, and character illustrations.", "role": "Design and development of digital communication pieces." },
+      "infografias": { "desc": "Infographics on environmental management and mental health." },
+      "nutriLiso":   { "desc": "Social media pieces for a hair care brand: promotions, anniversaries, and tips." },
+      "ilustracionDigital": { "desc": "Selection of digital illustrations in Photoshop and Illustrator." }
     }
   },
   "portfolio": {
@@ -83,5 +107,9 @@
     "error": "Something went wrong. Please try again or reach out to me on LinkedIn.",
     "consent": "I consent to the processing of my data according to the",
     "consentLink": "privacy policy"
+  },
+  "modal": {
+    "kinds": "Project Type", "areas": "Area", "tools": "Tools", "role": "My Role",
+    "code": "View Code", "behance": "View on Behance", "demo": "View Project"
   }
 }

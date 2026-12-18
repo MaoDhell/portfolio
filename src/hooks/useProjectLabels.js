@@ -1,12 +1,14 @@
 import { useTranslation } from 'react-i18next'
 
-const group = (category) => (category === 'software' ? 'soft' : 'visual')
-
 export const useProjectLabels = () => {
   const { t } = useTranslation()
+  const pick = (a, b, key) =>
+    t(`projects.${a}.${key}`, { defaultValue: t(`projects.${b}.${key}`, { defaultValue: key }) })
+
   return {
-    tech: (category, key) => t(`projects.tech_${group(category)}.${key}`, { defaultValue: key }),
-    kind: (category, key) => t(`projects.types_${group(category)}.${key}`, { defaultValue: key }),
+    tech: (_category, key) => pick('tech_soft', 'tech_visual', key),
+    kind: (_category, key) => pick('types_soft', 'types_visual', key),
     origin: (key) => t(`projects.types.${key}`, { defaultValue: key }),
+    area: (key) => t(`projects.areas.${key}`, { defaultValue: key }),
   }
 }

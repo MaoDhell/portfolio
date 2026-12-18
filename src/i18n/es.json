@@ -41,24 +41,52 @@
     "title": "Proyectos seleccionados",
     "subtitle": "Portafolio",
     "more": "Ver portafolio completo",
-    "types": { "class": "Proyecto de clase", "personal": "Personal", "freelance": "Freelance", "company": "Empresa", "collab": "Colaboración", "opensource": "Open Source", "contest": "Concurso" },
+    "areas": { "visualDev": "Arte visual", "visualDesign": "Diseño visual", "game": "Videojuegos" },
+    "status": { "wip": "En progreso" },
+    "types": { "class": "Proyecto de clase", "personal": "Personal", "freelance": "Freelance", "company": "Empresa", "collab": "Colaboración", "opensource": "Open Source", "contest": "Concurso", "exercise": "Ejercicio de portafolio" },
     "types_soft": {"web": "Aplicación Web", "mobile": "Aplicación Móvil", "desktop": "Aplicación de Escritorio", "game": "Videojuego", "frontend": "Frontend", "backend": "Backend", "fullstack": "Fullstack", 
                     "api": "API"},
-    "types_visual": {"illustration": "Ilustración", "concept": "Concept", "3dmodeling": "Modelado 3D", "assets": "Assets", "props": "Props", "environments": "Escenarios", "uiux": "UI/UX", "branding": "Branding", 
-                      "motiongraphics": "Motion Graphics", "postproduction": "Postproducción", "logos": "Logos", "hud": "Hud", "characters": "Personajes"},
-    "tech_soft": {"react": "React", "tailwind": "Tailwind", "nodejs": "Node.js", "java": "Java", "mysql": "MySQL", "springboot": "Spring Boot", "python": "Python", "blender": "Blender", "r3f": "R3F", 
-                  "html": "HTML", "css": "CSS", "firebase": "Firebase", "threejs": "Three.js", "unity": "Unity", "unreal": "Unreal", "sqlserver": "SQLServer", "mongodb": "MongoDB", "javascript": "JavaScript",   
-                  "streamlit": "Streamlit", "gemini": "Google Gemini API", "reportlab": "ReportLab", "reactnative": "React Native", "reactnavigation": "React Navigation"},
+    "types_visual": {
+        "illustration": "Ilustración", "concept": "Concept art", "characters": "Diseño de personajes",
+        "environments": "Diseño de escenarios", "assets2d": "Assets 2D", "assets3d": "Assets 3D",
+        "3dmodeling": "Modelado y render 3D", "exploratory": "Visual exploratorio", "motiongraphics": "Motion graphics",
+        "branding": "Branding e identidad visual", "graphics": "Diseño gráfico y comunicación",
+        "packaging": "Packaging", "uiux": "Diseño de interfaces", "hud": "HUD",
+        "gamedesign": "Game design", "narrative": "Diseño narrativo", "leveldesign": "Level design",
+        "prototyping": "Prototipado", "techart": "Technical art", "video": "Video"
+      },
+    "tech_soft": {"react": "React", "tailwind": "Tailwind", "nodejs": "Node.js", "java": "Java", "mysql": "MySQL", 
+                  "springboot": "Spring Boot", "python": "Python", "blender": "Blender", "r3f": "R3F", 
+                  "html": "HTML", "css": "CSS", "firebase": "Firebase", "threejs": "Three.js", "unity": "Unity", 
+                  "unreal": "Unreal", "sqlserver": "SQLServer", "mongodb": "MongoDB", "javascript": "JavaScript",   
+                  "streamlit": "Streamlit", "gemini": "Google Gemini API", "reportlab": "ReportLab", "reactnative": "React Native",
+                  "reactnavigation": "React Navigation"
+                },
     "tech_visual": {"blender": "Blender", "illustrator": "Illustrator", "figma": "Figma", "photoshop": "Photoshop", "aftereffects": "After Effects", "premiere": "Premiere", "substancepainter": "Substance Painter",
-                    "zbrush": "ZBrush"},
+                    "zbrush": "ZBrush", "capcut": "CapCut"},
     "origin": "Origen",
     "items": {
       "vetclinic": { "desc": "Aplicación para administrar información de pacientes (mascotas), historial médico, citas y más..." },
       "zentrix":   { "desc": "Centraliza el seguimiento de facturas, genera alertas clave, registra trazabilidad y produce informes automáticos." },
       "portfolio": { "desc": "Sitio web personal donde me presento como desarrolladora de software y visual, y muestro mis proyectos destacados." },
       "salary":    { "desc": "Aplicación desarrollada en Python para calcular y visualizar proyecciones de crecimiento salarial, integrando servicios externos mediante API REST.."},
-      "gameVault": { "desc": "Aplicación móvil de catálogo de videojuegos que integra navegación entre pantallas, formularios controlados y una sección de noticias con actualización automática." }
-      }
+      "gameVault": { "desc": "Aplicación móvil de catálogo de videojuegos que integra navegación entre pantallas, formularios controlados y una sección de noticias con actualización automática." },
+      "scarletto": {"desc": "Marca completa para una pastelería: nombre, isotipo, mascota, manual de identidad y aplicaciones.",
+                    "long": "Partí de un brief con la fundadora para construir la marca desde cero. El nombre sale de Scarlet, su nombre, y Scarletto encajaba con lo que ella visualizaba. Diseñé el isotipo de la fresa con una galleta mordida, un mico como mascota bsandome en su mascota real y todo el sistema visual: tipografía, paleta, usos correctos e incorrectos, y aplicaciones en papelería, merchandising y empaques.",
+                    "role": "Naming, isotipo, mascota, manual de identidad y aplicaciones."
+                  },
+      "betinto":     { "desc": "Manual de identidad, piezas gráficas y video para una marca de café.",
+                      "role": "Se realizó el manual de identidad a partir del logo existente y de ahi piezas gráficas y video. El logo ya lo tenía la marca." 
+                },
+      "vikingsBarber": { "desc": "Identidad visual para una barbería de temática vikinga.", "role": "Identidad hecha para la barbería de mi hermano." },
+      "ejerciciosIdentidad": { "desc": "Dos ejercicios de identidad completa: logo, patrón, paleta, variantes y aplicaciones." },
+      "squarePrime": { "desc": "Empaque minimalista en tonos verdes para un perfume dirigido a estudiantes universitarios, con render 3D.", "role":"Empaque modelado y diseñado en 3D como práctica" },
+      "orangeEve":   { "desc": "Envase para refrescos sin gluten dirigido a padres: color rojo misterioso y gráficos que sugieren una receta secreta, con renders 3D.", "role":"Empaque modelado y diseñado en 3D como práctica" },
+      "fundacion":   { "desc": "Piezas de comunicación digital para la Fundación Fraternidad Medellín, en alianza con Comfama: invitaciones, mensajes de temporada, mailings e ilustración de personajes.", "role": "Diseño y desarrollo de piezas de comunicación digital." },
+      "infografias": { "desc": "Infografías sobre gestión ambiental y salud mental." },
+      "nutriLiso":   { "desc": "Piezas para redes sociales de una marca de cuidado capilar: promociones, efemérides y consejos." },
+      "ilustracionDigital": { "desc": "Selección de ilustraciones digitales en Photoshop e Illustrator." }
+    }
   },
   "portfolio": {
     "back": "Volver",
@@ -84,5 +112,9 @@
     "error": "Algo falló. Intenta de nuevo o escríbeme por LinkedIn.",
     "consent": "Acepto el tratamiento de mis datos según la",
     "consentLink": "política de privacidad"
+  },
+  "modal": {
+  "kinds": "Tipo de proyecto", "areas": "Área", "tools": "Herramientas", "role": "Mi rol",
+  "code": "Ver código", "behance": "Ver en Behance", "demo": "Ver proyecto"
   }
 }

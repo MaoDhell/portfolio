@@ -41,22 +41,46 @@
     "title": "精选项目",
     "subtitle": "作品集",
     "more": "查看完整作品集",
-    "types": { "class": "课堂项目", "personal": "个人项目", "freelance": "自由职业", "company": "公司项目", "collab": "合作项目", "opensource": "开源项目", "contest": "竞赛项目" },
+    "areas": { "visualDev": "视觉艺术", "visualDesign": "视觉设计", "game": "视频游戏" },
+    "status": { "wip": "进行中" },
+    "types": { "class": "课堂项目", "personal": "个人项目", "freelance": "自由职业", "company": "公司项目", "collab": "合作项目", "opensource": "开源项目", "contest": "竞赛项目", "exercise": "作品集练习" },
     "types_soft": {"web": "Web 应用", "mobile": "移动应用", "desktop": "桌面应用", "game": "视频游戏", "frontend": "前端", "backend": "后端", "fullstack": "全栈", 
                     "api": "API"},
-    "types_visual":{"illustration":"插图","concept":"概念设计","3dmodeling":"3D建模","assets":"资源","props":"道具","environments":"环境","uiux":"UI/UX","branding":"品牌设计","motiongraphics":"动态图形",
-                    "postproduction":"后期制作","logos":"标志设计","hud":"HUD界面","characters":"角色设计"},
+    "types_visual": {
+        "illustration": "插图", "concept": "概念艺术", "characters": "角色设计",
+        "environments": "环境设计", "assets2d": "2D 资源", "assets3d": "3D 资源",
+        "3dmodeling": "3D 建模与渲染", "exploratory": "探索性视觉", "motiongraphics": "动态图形",
+        "branding": "品牌与视觉识别", "graphics": "平面设计与传播",
+        "packaging": "包装设计", "uiux": "界面设计", "hud": "HUD",
+        "gamedesign": "游戏设计", "narrative": "叙事设计", "leveldesign": "关卡设计",
+        "prototyping": "原型设计", "techart": "技术美 术", "video": "视频"
+      },
     "tech_soft":{"react":"React","tailwind":"Tailwind","nodejs":"Node.js","java":"Java","mysql":"MySQL","springboot":"Spring Boot","python":"Python","blender":"Blender","r3f":"R3F","html":"HTML",
                   "css":"CSS","firebase":"Firebase","threejs":"Three.js","unity":"Unity","unreal":"Unreal","sqlserver":"SQLServer","mongodb":"MongoDB","javascript":"JavaScript", "streamlit": "Streamlit",
                   "gemini": "Google Gemini API", "reportlab": "ReportLab", "reactnative": "React Native", "reactnavigation": "React Navigation"},
-   	"tech_visual":{"blender":"Blender","illustrator":"Illustrator","figma":"Figma","photoshop":"Photoshop","aftereffects":"After Effects","premiere":"Premiere","substancepainter":"Substance Painter","zbrush":"ZBrush"},
+   	"tech_visual":{"blender":"Blender","illustrator":"Illustrator","figma":"Figma","photoshop":"Photoshop","aftereffects":"After Effects","premiere":"Premiere","substancepainter":"Substance Painter","zbrush":"ZBrush", "capcut":"CapCut"},
    	"origin": 	"来源",
    	"items":{
      	"vetclinic":{"desc":"用于管理患者（宠物）信息、病历、预约等的应用程序。"},
      	"zentrix":{"desc":"集中跟踪发票，生成关键警报，记录可追溯性，并生成自动报告。"},
      	"portfolio":{"desc":"个人网站，展示我作为软件和视觉开发者的自我介绍，并展示我的精选项目。"},
       "salary":{"desc":"使用 Python 开发的应用程序，用于计算和可视化薪资增长预测，通过 REST API 集成外部服务。"},
-      "gameVault":{"desc":"使用 React Native 开发的移动应用程序，用于视频游戏目录。允许用户浏览游戏标题，查看详细信息，并通过交互式表单注册新游戏。"}
+      "gameVault":{"desc":"使用 React Native 开发的移动应用程序，用于视频游戏目录。允许用户浏览游戏标题，查看详细信息，并通过交互式表单注册新游戏。"},
+      "scarletto":{"desc":"为一家糕点店提供完整的品牌设计：名称、标志、吉祥物、身份手册和应用程序。",
+                    "long":"我从与创始人的简报开始，从零开始构建品牌。名称来自 Scarlet，她的名字，而 Scarletto 符合她的设想。我设计了带有咬过的饼干的草莓标志，一个基于她真实宠物的 mico 作为吉祥物，以及整个视觉系统：排版、调色板、正确和不正确的使用，以及在文具、商品和包装中的应用。",
+                    "role":"命名、标志设计、吉祥物设计、身份手册和应用程序。"
+                  },
+      "betinto":     { "desc": "为一家咖啡品牌提供身份手册、图形作品和视频。",
+                      "role": "身份手册是基于现有标志创建的，随后是图形作品和视频。该品牌已经拥有该标志。"
+                },
+      "vikingsBarber": { "desc": "为一家维京主题的理发店提供视觉识别。", "role": "为我兄弟的理发店创建的身份识别。" },
+      "ejerciciosIdentidad": { "desc": "两个完整的身份练习：标志、图案、调色板、变体和应用程序。" },
+      "squarePrime": { "desc": "为大学生设计的香水提供绿色调的极简包装，并进行 3D 渲染。", "role":"作为练习，进行了 3D 建模和设计的包装。" },
+      "orangeEve":   { "desc": "专为家长设计的无麸质气泡水包装：神秘的红色和暗示秘密配方的图形，并进行 3D 渲染。", "role":"作为练习，进行了 3D 建模和设计的包装。" },
+      "fundacion":   { "desc": "为 Fraternidad Medellín 基金会提供数字传播作品，与 Comfama 合作：邀请函、季节性信息、邮件和角色插图。", "role": "设计和开发数字传播作品。" },
+      "infografias": { "desc": "关于环境管理和心理健康的信息图表。" },
+      "nutriLiso":   { "desc": "为一家护发品牌提供社交媒体作品：推广、周年庆和小贴士。" },
+      "ilustracionDigital": { "desc": "在 Photoshop 和 Illustrator 中的数字插图精选。" }
     }
   },
   "portfolio": {
@@ -83,5 +107,9 @@
     "error": "发送失败，请重试或通过 LinkedIn 联系我。",
     "consent": "我同意根据",
     "consentLink": "隐私政策"
-  }   
+  },
+  "modal": {
+    "kinds": "项目类型", "areas": "领域", "tools": "工具", "role": "我的角色",
+    "code": "查看代码", "behance": "在 Behance 上查看", "demo": "查看项目"
+  }
 }
